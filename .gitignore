@@ -1,0 +1,20 @@
+# Pi config .gitignore
+
+# Session files (local to each device)
+sessions/
+*.session.jsonl
+*.session.json
+
+# Cache files
+cache/
+*.cache
+
+# Temporary files
+tmp/
+*.tmp
+
+# Agent-specific runtime state
+agent/runtime/
+
+# Don't track the .git directory itself
+.git/

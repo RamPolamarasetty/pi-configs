@@ -1,0 +1,28 @@
+{
+  "lastChangelogVersion": "0.78.1",
+  "defaultProvider": "openrouter",
+  "defaultModel": "xiaomi/mimo-v2-flash",
+  "defaultThinkingLevel": "medium",
+  "packages": [
+    "npm:pi-web-access",
+    "npm:pi-subagents",
+    "npm:pi-btw",
+    "npm:@apolosan/idea-refinement",
+    "npm:@aalzubidy/pi-signal"
+  ],
+  "providers": {
+    "kimi-coding": {
+      "baseUrl": "https://api.moonshot.cn/v1",
+      "api": "openai-completions",
+      "apiKey": "${KIMI_API_KEY}",
+      "models": [
+        {
+          "id": "kimi-k2-6",
+          "name": "Kimi K2.6",
+          "contextWindow": 262144,
+          "maxTokens": 8192
+        }
+      ]
+    }
+  }
+}
